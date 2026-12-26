@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright 2025 Esad Kopru, https://github.com/efkopru/pdf-to-image. Reuse only with credit: see LICENSE.md.
 from __future__ import annotations
 
 import sys

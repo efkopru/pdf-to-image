@@ -1,5 +1,7 @@
 # PDF to Images (PyMuPDF + Pillow)
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 Convert PDF pages to high-quality images (JPG, PNG, WEBP) via a simple command-line tool or an importable Python function.
 
 ---
@@ -77,3 +79,11 @@ out_dir = pdf_to_images(
 )
 print("Saved to:", out_dir)
 ```
+
+## Credit and reuse
+
+© 2025 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code and text, only with this reference:
+
+> Esad Kopru, *PDF to Images: a Command-Line Converter*, 2025, https://github.com/efkopru/pdf-to-image
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.
